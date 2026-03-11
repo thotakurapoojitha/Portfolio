@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poojitha · Java Full Stack Developer</title>
+
+  <!-- Bootstrap 5 + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome 6 (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- === NAVBAR (sticky, with emojis/icons) === -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" data-aos="fade-down">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <i class="fas fa-cube me-2"></i> T.POOJITHA
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home"><i class="fas fa-house"></i> Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about"><i class="fas fa-user-astronaut"></i> About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#experience"><i class="fas fa-briefcase"></i> Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects"><i class="fas fa-code"></i> Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills"><i class="fas fa-microchip"></i> Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+
+          <!-- NAVBAR RESUME LINK (direct download) -->
+          <li class="nav-item">
+            <a class="nav-link"
+               href="./assets/Poojitha Thotakura-Full Stack Java Developer.pdf"
+               download="Poojitha_Thotakura_Full_Stack_Java_Developer.pdf">
+              <i class="fas fa-file-pdf"></i> Resume <i class="fas fa-download ms-1"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- === HERO / HOME SECTION === -->
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="row align-items-center min-vh-100 gy-5">
+        <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
+          <div class="hero-emoji mb-3">👋🏽✨</div>
+
+          <!-- UPDATED HEADING WITH TYPING EFFECT -->
+          <h1 class="hero-name">
+            Poojitha<br>
+            <span class="hero-role typewriter">
+              Java Full Stack Developer
+            </span>
+          </h1>
+
+          <p class="lead text-muted my-4 hero-subtitle">
+            <i class="fas fa-crown me-2 hero-crown"></i>
+            Enterprise Java developer with experience of building scalable backend systems using Java, Spring Boot, JSP, Servlets, MySQL on backend and dynamic web applications using HTML, CSS, JavaScript, React on the frontend. Specialized in Spring ecosystem and database optimization.🚀☕
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#projects" class="btn btn-gradient"><i class="fas fa-rocket me-2"></i>View my work</a>
+            <a href="#contact" class="btn btn-outline-light rounded-pill px-4 py-2"><i class="fas fa-briefcase me-2"></i>Hire Me</a>
+          </div>
+          <div class="mt-5 d-flex gap-4 flex-wrap">
+            <span class="skill-badge"><i class="fab fa-java me-1"></i> Java 17/21</span>
+            <span class="skill-badge"><i class="fas fa-leaf me-1"></i> Spring Boot</span>
+            <span class="skill-badge"><i class="fas fa-cloud me-1"></i> Microservices</span>
+            <span class="skill-badge"><i class="fas fa-database me-1"></i> Hibernate</span>
+            <span class="skill-badge"><i class="fab fa-web me-1"></i>Html5,CSS3,JavaScript (ES6)</span>
+            <span class="skill-badge"><i class="fab fa-react me-1"></i> React</span>
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE: rounded image card -->
+        <div class="col-lg-5 text-center" data-aos="fade-left" data-aos-duration="500">
+          <div class="hero-image-wrapper">
+            <img src="assets/photo.png"
+                 alt="Thotakura Poojitha - Java Full Stack Developer"
+                 class="hero-image">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- === ABOUT SECTION === -->
+  <section id="about" class="py-5">
+    <div class="container py-5">
+      <h2 class="section-title" data-aos="fade-up">📋 About me</h2>
+      <div class="row g-5">
+        <div class="col-md-6" data-aos="fade-right">
+          <div class="custom-card">
+            <div class="card-icon">🧠💡</div>
+            <h3>Who am I?</h3>
+            <p>I'm a certified Java developer specializing in enterprise applications using Spring Boot, Hibernate, and MySQL. I architect robust backend systems and integrate them with responsive frontends using JSP, XML, and modern JavaScript.</p>
+            <div class="mt-4 d-flex flex-wrap">
+  <span class="skill-badge"><i class="fas fa-heart about-heart"></i> Coffee Brewing</span>
+  <span class="skill-badge"><i class="fas fa-robot"></i> AI tinkering</span>
+  <span class="skill-badge"><i class="fas fa-mountain"></i> Hiking</span>
+</div>
+
+          </div>
+        </div>
+        <div class="col-md-6" data-aos="fade-left">
+          <div class="custom-card">
+            <div class="card-icon">⚙️📈</div>
+            <h3>Fast facts</h3>
+            <ul class="list-unstyled">
+              <li class="mb-3"><i class="fas fa-check-circle text-primary me-2"></i> <strong>15+</strong> Projects built and deployed  </li>
+              <li class="mb-3"><i class="fas fa-check-circle text-primary me-2"></i> <strong>5</strong> tech stacks mastered</li>
+              <li class="mb-3"><i class="fas fa-check-circle text-primary me-2"></i> <strong>6+</strong> Internships Completed</li>
+              <li class="mb-3"><i class="fas fa-globe me-2"></i> Vijayawada</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- === EXPERIENCE SECTION === -->
+  <section id="experience" class="py-5 bg-black bg-opacity-25">
+    <div class="container py-5">
+      <h2 class="section-title" data-aos="fade-up">💼 Work experience</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="timeline-item" data-aos="fade-up">
+            <h4>Java Full Stack Trainee <span class="text-primary">@ Codegnan IT Solutions</span></h4>
+            <p class="text-muted">Jan 2025 - June 2025  · <i class="far fa-calendar"></i> 6 months</p>
+            <p>Built an Employee Management System handling 100+ records using Java, JDBC, Servlets, JSP, and MVC. Integrated MySQL database and implemented CRUD operations for multiple application modules.</p>
+          </div>
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+            <h4>Web Developer Intern<span class="text-primary"> @ TechSonIx Solutions</span></h4>
+            <p class="text-muted"> May 2025· <i class="far fa-calendar"></i> 4 weeks</p>
+            <p>Helped build websites that work well on any device, using HTML plus CSS alongside JavaScript to make them easy to use. Designed personal portfolio sites that highlight originality, clean code, plus up-to-date design standards. Better layout plus smoother browsing, with tuned parts that load quicker on any device.</p>
+          </div>
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+            <h4>Java Developer Intern <span class="text-primary">@ ElevateLabs</span></h4>
+            <p class="text-muted">July 2025 · August 2025 <i class="far fa-calendar"></i> 6 weeks</p>
+            <p>Developed RESTful web services using Spring MVC and JPA/Hibernate. Created dynamic JSP pages with JSTL and custom tags for frontend. Implemented complex SQL queries and stored procedures for reporting.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- === PROJECTS SECTION === -->
+<section id="projects" class="py-5">
+  <div class="container py-5">
+    <h2 class="section-title" data-aos="fade-up">🚀 Featured projects</h2>
+    <div class="row g-4">
+
+      <!-- Hospital Management System -->
+      <div class="col-md-6 col-lg-4" data-aos="zoom-in-up">
+        <div class="custom-card project-card">
+          <img src="https://shmsolutions.in/blog/wp-content/uploads/2025/06/Healthcare-professionals-collaborating-in-a-well-lit-hospital-corridor-emphasizing-teamwork-and-patient-care.jpg"
+               alt="Hospital Management System"
+               class="project-img img-fluid">
+          <h4 class="mt-3">Hospital Management System</h4>
+          <p class="mt-3">
+            Designed 6+ relational tables and executed optimized CRUD and JOIN queries.
+            Developed 10+ REST APIs using Spring Boot for managing patients, staff,
+            appointments, and billing modules.
+          </p>
+          <div class="mt-3">
+            <span class="badge bg-primary me-1">SpringBoot</span>
+            <span class="badge bg-secondary">RestAPI</span>
+            <span class="badge bg-info">AWS deployment</span>
+          </div>
+          <div class="mt-3 d-flex flex-wrap gap-2">
+            <a href="https://github.com/thotakurapoojitha/HospitalManagementSystem"
+               target="_blank"
+               class="btn btn-sm btn-outline-light project-btn">
+              <i class="fas fa-external-link-alt me-1"></i> Live
+            </a>
+            <a href="https://github.com/thotakurapoojitha/HospitalManagementSystem"
+               target="_blank"
+               class="btn btn-sm btn-outline-primary project-btn">
+              <i class="fab fa-github me-1"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Bank Management System -->
+      <div class="col-md-6 col-lg-4" data-aos="zoom-in-up" data-aos-delay="200">
+        <div class="custom-card project-card">
+          <img src="https://www.shutterstock.com/image-photo/digital-banking-financial-technology-concept-600nw-2474182493.jpg"
+               class="project-img img-fluid">
+          <h4 class="mt-3">Bank Management System</h4>
+          <p class="mt-3">
+            Programmed a bank management tool with Core Java, applying object-oriented
+            concepts, abstract templates, while weaving in interfaces to mirror actual
+            banking tasks. Set up an MVC setup that handled customer plus account
+            details smoothly using Java Collections.
+          </p>
+          <div class="mt-3">
+            <span class="badge bg-primary me-1">Core Java</span>
+            <span class="badge bg-secondary">Java Collections</span>
+            <span class="badge bg-info">Exception Handling</span>
+          </div>
+          <div class="mt-3 d-flex flex-wrap gap-2">
+            <a href="https://github.com/thotakurapoojitha/BankingManagementSystem"
+               target="_blank"
+               class="btn btn-sm btn-outline-light project-btn">
+              <i class="fas fa-external-link-alt me-1"></i> Live
+            </a>
+            <a href="https://github.com/thotakurapoojitha/BankingManagementSystem"
+               target="_blank"
+               class="btn btn-sm btn-outline-primary project-btn">
+              <i class="fab fa-github me-1"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- React Day Care -->
+      <div class="col-md-6 col-lg-4" data-aos="zoom-in-up" data-aos-delay="200">
+        <div class="custom-card project-card">
+          <img src="assets/Daycare.png"
+               class="project-img img-fluid">
+          <h4 class="mt-3">DayCare App Using React</h4>
+          <p class="mt-3">
+            A daycare tool made with React adjusts to screen sizes, managing doctor and patient details smoothly through live server links. From start to finish, each feature shaped stronger coding range, connecting front and back parts without hiccups.
+          </p>
+          <div class="mt-3">
+            <span class="badge bg-primary me-1">React</span>
+            <span class="badge bg-secondary">JavaScript</span>
+            <span class="badge bg-info">Html5 & CSS3</span>
+          </div>
+          <div class="mt-3 d-flex flex-wrap gap-2">
+            <a href="https://react-umber-delta.vercel.app/"
+               target="_blank"
+               class="btn btn-sm btn-outline-light project-btn">
+              <i class="fas fa-external-link-alt me-1"></i> Live
+            </a>
+            <a href="https://github.com/thotakurapoojitha/DayCare"
+               target="_blank"
+               class="btn btn-sm btn-outline-primary project-btn">
+              <i class="fab fa-github me-1"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- E‑commerce Platform -->
+      <div class="col-md-6 col-lg-4" data-aos="zoom-in-up" data-aos-delay="200">
+        <div class="custom-card project-card">
+          <img src="assets/e-commerce.png"
+               alt="E‑commerce Platform"
+               class="project-img img-fluid">
+          <h4 class="mt-3">E‑commerce platform</h4>
+          <p class="mt-3">
+            Launched a responsive, dark-themed luxury watch e‑commerce experience using
+            HTML, CSS, JavaScript, and Bootstrap, featuring glassmorphism UI,
+            category filtering, and a custom cart flow for a seamless shopping journey.
+          </p>
+          <div class="mt-3">
+            <span class="badge bg-primary me-1">JavaScript</span>
+            <span class="badge bg-secondary">CSS3</span>
+            <span class="badge bg-info">Html5</span>
+          </div>
+          <div class="mt-3 d-flex flex-wrap gap-2">
+            <a href="https://e-commerce-platform-lilac.vercel.app"
+               target="_blank"
+               class="btn btn-sm btn-outline-light project-btn">
+              <i class="fas fa-external-link-alt me-1"></i> Live
+            </a>
+            <a href="https://github.com/thotakurapoojitha/E-commerce-Platform"
+               target="_blank"
+               class="btn btn-sm btn-outline-primary project-btn">
+              <i class="fab fa-github me-1"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!--WeatherApp with Api-->
+      <div class="col-md-6 col-lg-4" data-aos="zoom-in-up" data-aos-delay="200">
+        <div class="custom-card project-card">
+          <img src="assets/weatherappimg.png"
+               class="project-img img-fluid">
+          <h4 class="mt-3">WeatherApp</h4>
+          <p class="mt-3">
+            A live weather tool came together through HTML, CSS, and JavaScript, pulling current data via an API. Location-driven forecasts appear based on user position. One week of daily conditions shows up clearly. Real-time updates keep the info fresh.
+Fresh code updates flowed through GitHub, while Vercel handled live deployment - keeping everything running smoothly under real-world demand.
+          </p>
+          <div class="mt-3">
+            <span class="badge bg-primary me-1">JavaScript & API</span>
+            <span class="badge bg-secondary">CSS3</span>
+            <span class="badge bg-info">Html5</span>
+          </div>
+          <div class="mt-3 d-flex flex-wrap gap-2">
+            <a href="https://weather-app-seven-livid-31.vercel.app/"
+               target="_blank"
+               class="btn btn-sm btn-outline-light project-btn">
+              <i class="fas fa-external-link-alt me-1"></i> Live
+            </a>
+            <a href="https://github.com/thotakurapoojitha/WeatherApp"
+               target="_blank"
+               class="btn btn-sm btn-outline-primary project-btn">
+              <i class="fab fa-github me-1"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    
+      <!--HTML+CSS-->
+      <div class="col-md-6 col-lg-4" data-aos="zoom-in-up" data-aos-delay="200">
+        <div class="custom-card project-card">
+          <img src="assets/restuarant.png"
+               class="project-img img-fluid">
+          <h4 class="mt-3">Restaurant Landing Page</h4>
+          <p class="mt-3">
+            A new way to see a restaurant's web presence begins with tidy code, built using basic HTML and CSS. Wide visuals come first - drawing eyes without shouting. Instead of clutter, there are open spaces where food stands out like quiet stars. Reservations move easily across phones, tablets, or desktops, never stumbling. Letters form words in steady typefaces, grounded but breathing. The whole design stays thin on extras, yet somehow hums.
+          </p>
+          <div class="mt-3">
+            <span class="badge bg-primary me-1">CSS3</span>
+            <span class="badge bg-secondary">Html5</span>
+            
+          </div>
+          <div class="mt-3 d-flex flex-wrap gap-2">
+            <a href="https://restaurant-landing-page-seven-kappa.vercel.app/"
+               target="_blank"
+               class="btn btn-sm btn-outline-light project-btn">
+              <i class="fas fa-external-link-alt me-1"></i> Live
+            </a>
+            <a href="https://github.com/thotakurapoojitha/RestaurantLandingPage"
+               target="_blank"
+               class="btn btn-sm btn-outline-primary project-btn">
+              <i class="fab fa-github me-1"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+            <!-- See all projects on GitHub -->
+      <div class="col-12" data-aos="fade-up" data-aos-delay="300">
+        <div class="custom-card text-center py-4">
+          <h4 class="mb-3">Want to Explore more?</h4>
+          <p class="text-muted mb-3">
+            See all my projects, experiments, and practice repos on GitHub.
+          </p>
+          <a href="https://github.com/thotakurapoojitha?tab=repositories"
+             target="_blank"
+             class="btn btn-gradient px-4">
+            <i class="fab fa-github me-2"></i>See all projects on GitHub
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+  <!-- === SKILLS SECTION === -->
+<section id="skills" class="py-5 bg-black bg-opacity-25">
+  <div class="container py-5">
+    <div class="row mb-4">
+      <div class="col-12 text-center">
+        <h2 class="section-title">🔧 Skills</h2>
+        <p class="section-subtitle">
+          I am a Java Full Stack Developer working on both frontend and backend.
+        </p>
+      </div>
+    </div>
+
+    <div class="row g-4">
+      <!-- Frontend -->
+      <div class="col-md-4" data-aos="fade-up">
+        <div class="info-card custom-card shadow-sm h-100">
+          <h6 class="mb-3">Frontend</h6>
+
+          <div class="skill-item">
+            <span>HTML</span><span>90%</span>
+          </div>
+          <div class="progress mb-3">
+            <div class="progress-bar" style="width: 90%"></div>
+          </div>
+
+          <div class="skill-item">
+            <span>CSS</span><span>85%</span>
+          </div>
+          <div class="progress mb-3">
+            <div class="progress-bar" style="width: 85%"></div>
+          </div>
+
+          <div class="skill-item">
+            <span>JavaScript</span><span>80%</span>
+          </div>
+          <div class="progress mb-3">
+            <div class="progress-bar" style="width: 80%"></div>
+          </div>
+
+          <div class="skill-item">
+            <span>React</span><span>75%</span>
+          </div>
+          <div class="progress mb-3">
+            <div class="progress-bar" style="width: 75%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Backend -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="info-card custom-card shadow-sm h-100">
+          <h6 class="mb-3">Backend (Java)</h6>
+
+          <div class="skill-item">
+            <span>Core Java</span><span>85%</span>
+          </div>
+          <div class="progress mb-3">
+            <div class="progress-bar" style="width: 85%"></div>
+          </div>
+
+          <div class="skill-item">
+            <span>JSP &amp; Servlets</span><span>80%</span>
+          </div>
+          <div class="progress mb-3">
+            <div class="progress-bar" style="width: 80%"></div>
+          </div>
+
+          <div class="skill-item">
+            <span>Spring Boot</span><span>80%</span>
+          </div>
+          <div class="progress mb-3">
+            <div class="progress-bar" style="width: 80%"></div>
+          </div>
+
+          <div class="skill-item">
+            <span>JUnit</span><span>75%</span>
+          </div>
+          <div class="progress mb-3">
+            <div class="progress-bar" style="width: 75%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Database & Tools -->
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="info-card custom-card shadow-sm h-100">
+          <h6 class="mb-3">Database &amp; Tools</h6>
+
+          <div class="skill-item">
+            <span>MySQL</span><span>80%</span>
+          </div>
+          <div class="progress mb-3">
+            <div class="progress-bar" style="width: 80%"></div>
+          </div>
+
+          <div class="skill-item">
+            <span>REST APIs</span><span>75%</span>
+          </div>
+          <div class="progress mb-3">
+            <div class="progress-bar" style="width: 75%"></div>
+          </div>
+
+          <div class="skill-item">
+            <span>Git / GitHub</span><span>80%</span>
+          </div>
+          <div class="progress mb-3">
+            <div class="progress-bar" style="width: 80%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- === CERTIFICATIONS SECTION (NEW) === -->
+  <section id="certifications" class="py-5 bg-black bg-opacity-25">
+  <div class="container py-5">
+    <h2 class="section-title" data-aos="fade-up">🏅 Certifications</h2>
+
+    <div class="row g-4">
+      <!-- Oracle Java Foundations -->
+      <div class="col-md-4" data-aos="zoom-in-up">
+        <div class="custom-card text-center">
+          <div class="card-icon">☕</div>
+          <h4>Oracle Certified: Java Foundations</h4>
+          <p>2026</p>
+          <p><strong>Issued by:</strong> Oracle</p>
+          <p>
+            Validated skills in modern Java, collections, streams, lambdas, and
+            performance‑oriented coding practices.
+          </p>
+        </div>
+      </div>
+
+      <!-- Core Java with OOPs -->
+      <div class="col-md-4" data-aos="zoom-in-up">
+        <div class="custom-card text-center">
+          <div class="card-icon">👨🏻‍💻</div>
+          <h4>Core Java with OOPs</h4>
+          <p>2026</p>
+          <p><strong>Issued by:</strong> GeeksforGeeks</p>
+          <p>
+            Completed Core Java with OOPs, practicing classes and objects,
+            inheritance, polymorphism, encapsulation, abstraction, exception
+            handling, and collections through real Java coding exercises.
+          </p>
+        </div>
+      </div>
+
+      <!-- SQL & Relational Databases -->
+      <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="100">
+        <div class="custom-card text-center">
+          <div class="card-icon">🛢</div>
+          <h4>SQL & Relational Databases 101</h4>
+          <p>2025</p>
+          <p><strong>Issued by:</strong> IBM SkillsBuild</p>
+          <p>
+            Gained hands-on experience designing tables, defining primary and
+            foreign keys, applying constraints, basic normalization, and
+            writing multi-table joins for practical data scenarios.
+          </p>
+        </div>
+      </div>
+
+      <!-- Front-End Web Development -->
+      <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="200">
+        <div class="custom-card text-center">
+          <div class="card-icon">🖥️</div>
+          <h4>Front-End Web Development</h4>
+          <p>2026</p>
+          <p><strong>Issued by:</strong>Sololearn</p>
+          <p>
+            Completed structured training in responsive UI, modern CSS, and
+            JavaScript, building interactive, mobile-friendly pages and
+            component-based layouts.
+          </p>
+        </div>
+      </div>
+
+      <!-- AWS Cloud Practitioner -->
+      <div class="col-md-4" data-aos="zoom-in-up" data-aos-delay="300">
+        <div class="custom-card text-center">
+          <div class="card-icon">☁️</div>
+          <h4>AWS Cloud Practitioner Essentials</h4>
+          <p>2026</p>
+          <p><strong>Issued by:</strong> Amazon Web Services & Simplilearn</p>
+          <p>
+            Demonstrated understanding of core AWS services, basic architectures,
+            and cost‑efficient cloud solutions supporting Java and web
+            applications.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="py-5">
+    <div class="container py-5">
+      <h2 class="section-title" data-aos="fade-up">📬 Let's Connect</h2>
+      <div class="row g-4">
+        <div class="col-md-6" data-aos="fade-right">
+          <div class="custom-card">
+            <div class="card-icon">📨 ☕</div>
+            <h4>Drop a Message</h4>
+            <p><i class="fas fa-envelope me-2 text-primary"></i> thotakurapoojitha5@gmail.com</p>
+            <p><i class="fas fa-phone-alt me-2 text-primary"></i> +91 7702895386</p>
+            <div class="d-flex gap-3 mt-4">
+              <a href="https://www.linkedin.com/in/thotakurapoojitha/" class="btn btn-outline-light rounded-circle p-3"><i class="fab fa-linkedin-in"></i></a>
+              <a href="https://github.com/thotakurapoojitha" class="btn btn-outline-light rounded-circle p-3"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6" data-aos="fade-left">
+          <div class="custom-card d-flex flex-column align-items-start">
+            <div class="card-icon">📄👇 </div>
+            <h4>Resume & Credentials</h4>
+            <p>Download my detailed CV including Java certifications, enterprise experience, and technical achievements.</p>
+
+            <a href="./assets/Poojitha Thotakura_Full Stack Java Developer.pdf"
+               class="btn btn-gradient mt-2"
+               id="resumeDownloadBtn"
+               download="Poojitha_Thotakura_Full_Stack_Java_Developer.pdf">
+              <i class="fas fa-download me-2"></i>Download Resume
+            </a>
+
+            <small class="text-muted mt-3"><i class="far fa-file-pdf me-1"></i> Updated March 2026 · Java 21 Certified</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- === FOOTER === -->
+  <footer class="py-4">
+    <div class="container text-center">
+      <p class="mb-0">🧑‍🚀 © 2026 Thotakura Poojitha . All rights reserved</p>
+      <div class="mt-2 small text-muted">
+        <span class="me-3"><i class="fab fa-java"></i> Java Champion</span>
+        <span class="me-3"><i class="fas fa-bolt"></i> Spring Professional</span>
+        <span><i class="fas fa-cloud"></i> Cloud Native</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts: Bootstrap, AOS, and custom JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
